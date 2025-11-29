@@ -5,7 +5,7 @@ const BuyerDashboard = () => {
   return (
     <div className="dashboard-container">
       <header className="dashboard-header">
-        <div className="logo">FarmConnect</div>
+        <div className="logo">VERDURA</div>
         <nav className="main-nav">
           <a href="#">Marketplace</a>
           <a href="#">Orders</a>

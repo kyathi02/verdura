@@ -24,8 +24,8 @@ function App() {
       <div className="main-wrapper">
         <header className="main-header">
           <div className="logo-area">
-            <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png" alt="FarmConnect Logo" className="main-logo" />
-            <span className="brand-title">FarmConnect</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png" alt="VERDURA Logo" className="main-logo" />
+            <span className="brand-title">VERDURA</span>
           </div>
           <nav className="main-nav">
             <Link to="/marketplace" className="nav-link">Marketplace</Link>

@@ -27,9 +27,9 @@ const Login = ({ onLogin }) => {
     <div className="login-container">
       <div className="login-box">
         <div className="login-logo">
-          <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png" alt="FarmConnect Logo" style={{width: 48, height: 48}} />
+          <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png" alt="VERDURA Logo" style={{width: 48, height: 48}} />
         </div>
-        <h2>Welcome to FarmConnect</h2>
+        <h2>Welcome to VERDURA</h2>
         <p className="subtitle">Join our sustainable farming marketplace</p>
         <div className="login-tabs">
           <button className="active">Sign In</button>

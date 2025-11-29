@@ -65,7 +65,7 @@ const Marketplace = () => {
     <div className="marketplace-container">
       <header className="marketplace-header">
         <div className="logo-search">
-          <div className="logo">FarmConnect</div>
+          <div className="logo">VERDURA</div>
           <input className="search-bar" placeholder="Search products, farmers..." />
         </div>
         <nav className="main-nav">
